@@ -13,7 +13,7 @@ def index():
 
 @app.route("/api/memos", methods=["GET"])
 def api_get_memos():
-    """すべてのメモを取得する"""
+    """すべてのメモを取得"""
     memos=get_all_memos()
     return jsonify(memos)
 
